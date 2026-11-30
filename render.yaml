@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: aspirex-web
+    runtime: node
+    plan: starter
+    rootDir: Downloads/Campus-Catalyst-Shared
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /healthz
+    disk:
+      name: aspirex-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /var/data
+      - key: SESSION_SECRET
+        generateValue: true

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="5" y1="5" x2="95" y2="95" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7657F6"/>
+      <stop offset="1" stop-color="#12CDEB"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="20" fill="url(#bg)"/>
+  <circle cx="36" cy="49" r="23" fill="#202344" fill-opacity=".8" stroke="#A8F5FF" stroke-opacity=".8" stroke-width="2"/>
+  <circle cx="65" cy="49" r="23" fill="#33265B" fill-opacity=".82" stroke="#E1D8FF" stroke-opacity=".8" stroke-width="2"/>
+  <text x="36" y="56" text-anchor="middle" fill="#B7FAFF" font-family="Arial,sans-serif" font-size="21" font-weight="700">Py</text>
+  <text x="65" y="56" text-anchor="middle" fill="#F2ECFF" font-family="Arial,sans-serif" font-size="21" font-weight="700">J</text>
+  <path d="M55 25c-3-4 3-5 1-9M63 24c-3-4 3-5 1-9" stroke="#D8FBFF" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

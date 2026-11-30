@@ -1,0 +1,29 @@
+# # Dependencies
+# node_modules/
+
+# # Environment & Credentials
+# .env
+# *.local
+# *.local.json
+# .data/
+
+# # System & Temp files
+# .DS_Store
+# Thumbs.db
+# *.log
+# Environment & Credentials
+# .env
+# .env.*
+# !.env.example
+# *.local
+# *.local.json
+# .data/
+
+node_modules/
+.env
+.env.*
+!.env.example
+
+.data/
+*.log
+.DS_Store
